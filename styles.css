@@ -351,6 +351,12 @@ a:hover { opacity: .75; }
   line-height: 1.75;
   font-size: 0.975rem;
 }
+.hero-seeking {
+  display: block;
+  margin-top: 0.75rem;
+  color: var(--text);
+  font-weight: 600;
+}
 
 .hero-links {
   display: flex;
