@@ -21,6 +21,7 @@
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -37,7 +38,7 @@
           <span class="cursor">|</span>
         </h2>
         <p class="hero-bio">
-          Junior at the University of Alabama pursuing a degree in Computer Science. 
+          Senior at the University of Alabama pursuing a degree in Computer Science. 
           I'm passionate about solving problems (especially through code) and always eager to take on new challenges; both within 
           computer science and in other professional and educational settings.
         </p>
@@ -76,31 +77,40 @@
         <div class="skill-group">
           <h3 class="skill-group-title">Languages</h3>
           <div class="skill-tags">
-            <span class="tag">C/C++</span>
-            <span class="tag">Python</span>
+            <span class="tag">C</span>
+            <span class="tag">C++</span>
             <span class="tag">C#</span>
             <span class="tag">Java</span>
             <span class="tag">JavaScript</span>
+            <span class="tag">Python</span>
             <span class="tag">SQL</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
           </div>
         </div>
         <div class="skill-group">
-          <h3 class="skill-group-title">Frameworks & Libraries</h3>
+          <h3 class="skill-group-title">Frameworks &amp; Libraries</h3>
           <div class="skill-tags">
+            <span class="tag">.NET</span>
+            <span class="tag">WPF</span>
             <span class="tag">React</span>
             <span class="tag">Node.js</span>
             <span class="tag">Flask</span>
-            <span class="tag">Spring Boot</span>
+            <span class="tag">Selenium</span>
+            <span class="tag">xUnit</span>
           </div>
         </div>
         <div class="skill-group">
-          <h3 class="skill-group-title">Tools & Platforms</h3>
+          <h3 class="skill-group-title">Tools &amp; Technologies</h3>
           <div class="skill-tags">
             <span class="tag">Git</span>
-            <span class="tag">Linux</span>
+            <span class="tag">GitLab</span>
             <span class="tag">Docker</span>
-            <span class="tag">VS Code</span>
             <span class="tag">AWS</span>
+            <span class="tag">Ollama</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">VS Code</span>
           </div>
         </div>
         <div class="skill-group">
@@ -110,7 +120,11 @@
             <span class="tag">Algorithms</span>
             <span class="tag">OOP</span>
             <span class="tag">REST APIs</span>
-            <span class="tag">Agile</span>
+            <span class="tag">Unit Testing</span>
+            <span class="tag">LLM Integration</span>
+            <span class="tag">Prompt Engineering</span>
+            <span class="tag">Database Design</span>
+            <span class="tag">Embedded Systems</span>
           </div>
         </div>
       </div>
@@ -124,7 +138,51 @@
       <div class="projects-grid">
 
         <div class="project-card">
-          <img class="project-img" src="https://i.gyazo.com/2549901cb3a8b8334c587c833fc4f7c3.png" alt="Tornado Tracker Screenshot" />
+          <img class="project-img" src="images/tidy-card.png" data-full="images/tidy.png" alt="Tidy Screenshot" />
+          <div class="project-card-header">
+            <svg class="folder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>
+            <div class="project-links">
+              <a href="https://github.com/sky-t123/Tidy" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Tidy</h3>
+          <p class="project-desc">A Windows desktop pet that uses a local LLM to turn plain-English requests into folder cleanup plans you approve before anything moves. Deterministic validation catches 20+ model failure modes, every file operation is reversible, and it's backed by 190+ xUnit tests and a live-model evaluation suite.</p>
+          <div class="project-tags">
+            <span class="tag small">C#</span>
+            <span class="tag small">WPF</span>
+            <span class="tag small">.NET 8</span>
+            <span class="tag small">Ollama</span>
+            <span class="tag small">xUnit</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img class="project-img" src="images/mycelium.png" alt="Mycelium Screenshot" />
+          <div class="project-card-header">
+            <svg class="folder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>
+            <div class="project-links">
+              <a href="https://github.com/sky-t123/Mycelium" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://sky-t123.github.io/Mycelium/mycelium.html" target="_blank" rel="noopener" aria-label="Live demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Mycelium</h3>
+          <p class="project-desc">A dependency-free, turn-based browser strategy game. Grow a fungal network across terrain generated from layered noise, manage energy, and outmaneuver ant colonies driven by Manhattan-distance AI to reach the Ancient Root. Includes an 11-step interactive tutorial.</p>
+          <div class="project-tags">
+            <span class="tag small">HTML5</span>
+            <span class="tag small">Canvas</span>
+            <span class="tag small">Vanilla JS</span>
+            <span class="tag small">Game Dev</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img class="project-img" src="images/tornado-tracker.png" alt="Tornado Tracker Screenshot" style="--img-focus: 30% top" />
           <div class="project-card-header">
             <svg class="folder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>
             <div class="project-links">
@@ -147,42 +205,49 @@
           </div>
         </div>
 
-        <div class="project-card">
-          <img class="project-img" src="https://i.gyazo.com/1ded98301921ba5ad8bec2bc80552413.png" alt="Mycellium Screenshot" />
-          <div class="project-card-header">
-            <svg class="folder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>
-            <div class="project-links">
-              <a href="https://github.com/sky-t123/Mycelium" target="_blank" rel="noopener" aria-label="GitHub">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-              <a href="https://sky-t123.github.io/Mycelium/mycelium.html" target="_blank" rel="noopener" aria-label="Live demo">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">Mycellium</h3>
-          <p class="project-desc">A turn-based strategy game where you grow a fungal network across a procedurally generated map. Manage energy, absorb terrain types, and avoid ant colonies to reach the Ancient Root. Built entirely in HTML5.</p>
-          <div class="project-tags">
-            <span class="tag small">HTML5</span>
-            <span class="tag small">Canvas</span>
-            <span class="tag small">Vanilla JS</span>
-            <span class="tag small">Game Dev</span>
-          </div>
-        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <div class="exp-grid">
+        <div class="exp-card">
+          <div class="exp-head">
+            <h3 class="exp-role">AI Trainer</h3>
+            <span class="exp-date">May 2026 – Aug 2026</span>
+          </div>
+          <p class="exp-org">Handshake AI</p>
+          <ul class="exp-points">
+            <li>Evaluated AI-generated responses for accuracy, relevance, and adherence to task requirements.</li>
+            <li>Designed and refined prompts to generate high-quality training and evaluation data for large language models.</li>
+          </ul>
+        </div>
+        <div class="exp-card">
+          <div class="exp-head">
+            <h3 class="exp-role">Gelato Artist &amp; Barista</h3>
+            <span class="exp-date">May 2025 – Aug 2025</span>
+          </div>
+          <p class="exp-org">Amorino Gelato · Atlanta, GA</p>
+          <ul class="exp-points">
+            <li>Prepared gelato and espresso beverages while providing customer service.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- EDUCATION -->
-  <section id="education" class="section section-alt">
+  <section id="education" class="section">
     <div class="container">
       <h2 class="section-title">Education</h2>
       <div class="education-card">
         <div class="edu-left">
           <h3 class="edu-school">The University of Alabama</h3>
           <p class="edu-degree">B.S. Computer Science</p>
-          <p class="edu-date">Aug 2023 – May 2027 (Expected)</p>
+          <p class="edu-date">Aug 2023 – Dec 2027 (Expected)</p>
           <p class="edu-gpa">GPA: 3.6 / 4.0</p>
         </div>
         <div class="edu-right">
@@ -197,7 +262,12 @@
           </div>
           <h4 class="edu-subtitle" style="margin-top:1rem;">Clubs & Activities</h4>
           <div class="skill-tags">
-            <span class="tag small">Astrorobotics Programmer</span>
+            <span class="tag small">Alabama Astrobotics Programmer</span>
+          </div>
+          <h4 class="edu-subtitle" style="margin-top:1rem;">Honors</h4>
+          <div class="skill-tags">
+            <span class="tag small">President's List</span>
+            <span class="tag small">Dean's List</span>
           </div>
         </div>
       </div>
@@ -205,11 +275,11 @@
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="section">
+  <section id="contact" class="section section-alt">
     <div class="container contact-container">
       <h2 class="section-title">Contact</h2>
       <p class="contact-desc">
-        I'm currently open to internship opportunities for Summer 2026.
+        I'm currently open to internship opportunities for Summer 2027 and full-time roles starting after I graduate in December 2027.
         Whether you have a question, a project idea, or anything else, my inbox is open.
       </p>
       <div class="contact-links">

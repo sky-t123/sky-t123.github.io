@@ -38,7 +38,7 @@ sections.forEach(s => navObserver.observe(s));
 
 // ===== FADE-IN ON SCROLL =====
 const fadeEls = document.querySelectorAll(
-  '.project-card, .timeline-card, .education-card, .skill-group, .contact-item'
+  '.project-card, .exp-card, .education-card, .skill-group, .contact-item'
 );
 
 const fadeObserver = new IntersectionObserver(
@@ -538,4 +538,66 @@ window.addEventListener('scroll', () => updateTargets(lastMx, lastMy), { passive
     h.el.style.setProperty('--title-c2', lerpRGB(TEXT_RGB, ACCENT2_RGB, i));
   });
   requestAnimationFrame(animateHeadings);
+})();
+
+// ── Project screenshot viewer (click to enlarge) ──
+(function initLightbox() {
+  const imgs = document.querySelectorAll('.project-img');
+  if (!imgs.length) return;
+
+  const box = document.createElement('div');
+  box.className = 'lightbox';
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  box.setAttribute('aria-hidden', 'true');
+  box.innerHTML = `
+    <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
+    <img alt="" />
+    <span class="lightbox-caption"></span>`;
+  document.body.appendChild(box);
+
+  const big = box.querySelector('img');
+  const caption = box.querySelector('.lightbox-caption');
+  const closeBtn = box.querySelector('.lightbox-close');
+  let opener = null;
+
+  function open(img) {
+    opener = img;
+    big.src = img.dataset.full || img.currentSrc || img.src;
+    big.alt = img.alt;
+    caption.textContent = img.closest('.project-card')?.querySelector('.project-title')?.textContent || img.alt;
+    box.classList.add('open');
+    box.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+
+  function close() {
+    if (!box.classList.contains('open')) return;
+    box.classList.remove('open');
+    box.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (opener) opener.focus();
+  }
+
+  const hintText = window.matchMedia('(hover: none)').matches ? 'Tap to enlarge' : 'Click to enlarge';
+
+  imgs.forEach(img => {
+    const hint = document.createElement('span');
+    hint.className = 'img-hint';
+    hint.setAttribute('aria-hidden', 'true');
+    hint.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>${hintText}`;
+    img.after(hint);
+
+    img.tabIndex = 0;
+    img.setAttribute('role', 'button');
+    img.setAttribute('aria-label', `Enlarge ${img.alt}`);
+    img.addEventListener('click', () => open(img));
+    img.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); }
+    });
+  });
+
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
 })();
